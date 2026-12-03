@@ -92,7 +92,9 @@ This project is an independent learning environment, not a production deployment
 
 ## Professional Portfolio
 
-A detailed technical portfolio with implementation photographs, architecture documentation, and troubleshooting evidence will be included in this repository.
+[View Full Technical Portfolio (PDF)](./Curtis%20Manning%20Elastic%20SIEM%20Portfolio%201.pdf)
+
+The technical portfolio documents the lab architecture, Elastic Stack configuration, implementation screenshots, infrastructure troubleshooting, and service validation.
 
 ## Skills Demonstrated
 
